@@ -45,8 +45,17 @@ def api(method, path, body=None):
         "Accept": "application/json", "Content-Type": "application/json",
         "Authorization": "Bearer " + KEY,
         "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.status, json.loads(r.read() or b"{}")
+    last_exc = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.status, json.loads(r.read() or b"{}")
+        except urllib.error.HTTPError:
+            raise
+        except Exception as e:  # transient disconnects seen on predicted.gg
+            last_exc = e
+            time.sleep(2 * (attempt + 1))
+    raise last_exc
 
 
 def yahoo(symbol):
