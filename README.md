@@ -34,3 +34,9 @@ moderate-exposure ETF basket instead of concentrated bets:
 
 No secrets are committed; the grading sandbox runs offline with
 `env_secrets: false`.
+
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/karmilanerila/predicted-stocks-week01-cakra-steady/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/karmilanerila/predicted-stocks-week01-cakra-steady/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+
+Bounty: https://make.fun/bounty/predicted-stocks-week-01
